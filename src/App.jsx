@@ -7,7 +7,7 @@ import {
   ArrowLeftRight, ArrowLeft, Gauge, Compass, Calendar
 } from 'lucide-react'
 
-const API = 'http://localhost:4000/api'
+const API = "/api"
 
 const corporations = [
   ['ALL', 'ಎಲ್ಲಾ ಸಂಸ್ಥೆಗಳು'],
